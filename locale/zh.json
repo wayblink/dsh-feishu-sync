@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "飞书群消息同步",
+    "description": "定时把飞书群消息同步到本地 SQLite，并在右侧栏提供搜索与同步状态面板。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

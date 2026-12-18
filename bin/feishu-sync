@@ -1,0 +1,6 @@
+#!/bin/sh
+# feishu-sync — CLI wrapper around this bundle's Python sync core.
+# Works from a checkout, a linked package, or a global npm install.
+set -eu
+here=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+exec "${FEISHU_SYNC_PYTHON:-python3}" "$here/../python/feishu_sync.py" "$@"

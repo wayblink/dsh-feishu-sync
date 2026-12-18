@@ -1,0 +1,8 @@
+# 通用配置：所有路径都有默认值（数据在 ~/.feishu-sync/，lark-cli 自动探测）。
+# 需要覆盖时，在 DSH profile 的 cordis.patch.yml 里按 id 覆盖，不要改这个文件。
+- insert:
+    - id: feishu-sync
+      name: 'dsh-feishu-sync'
+      config:
+        intervalSec: 300
+        autoSync: true

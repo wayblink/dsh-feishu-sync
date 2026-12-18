@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Feishu group sync",
+    "description": "Syncs messages from a Feishu group into local SQLite on a timer and adds a sidebar panel for search and sync status.",
+    "detail": "docs/DETAIL.en.md"
+  }
+}

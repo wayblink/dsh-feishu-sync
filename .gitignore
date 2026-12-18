@@ -1,0 +1,6 @@
+# 本地数据与构建产物，不随包分发
+data/
+logs/
+node_modules/
+*.log
+.DS_Store
